@@ -1,4 +1,4 @@
-Please check 'Projects' for tasks. 
+This process log is written alongside 'Projects' tab next to the 'Wiki' tab.
 
 # 2020. 05. 03 
 
